@@ -27,7 +27,7 @@
       "src": "https://github.com/alexvzyl/nordic.nvim"
     },
     "nui.nvim": {
-      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
+      "rev": "a2ef3bb6d871dc920af900fd653b8338f3339920",
       "src": "https://github.com/MunifTanjim/nui.nvim"
     },
     "nvim-autopairs": {
@@ -44,7 +44,7 @@
       "version": "'main'"
     },
     "nvim-web-devicons": {
-      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
+      "rev": "567ab1b3bf6c4ee39ed80e3ef0bf2514df0923f3",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
