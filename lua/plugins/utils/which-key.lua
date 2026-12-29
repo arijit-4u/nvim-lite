@@ -19,4 +19,5 @@ wk.add({
 	{ "<leader>t", group = "toggle" },
 	{ "<leader>l", group = "lint" },
 	{ "<leader>u", group = "ui" },
+	{ "<leader>x", group = "trouble" },
 })

@@ -20,6 +20,10 @@ map("n", "<C-u>", "<C-u>zz", { desc = "Scroll up and center" })
 map("v", "<", "<gv", { desc = "Outdent selection" })
 map("v", ">", ">gv", { desc = "Indent selection" })
 
+-- Move the selected lines down or up, keeping the selection and re-indenting
+vim.keymap.set("x", "J", ":m '>+1<CR>gv=gv", { silent = true, desc = "Move selection down" })
+vim.keymap.set("x", "K", ":m '<-2<CR>gv=gv", { silent = true, desc = "Move selection up" })
+
 -- Toggle diagnostics
 map("n", "<leader>td", function()
 	vim.diagnostic.enable(not vim.diagnostic.is_enabled())
